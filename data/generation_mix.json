@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:35:46+00:00",
+  "generated_at": "2026-12-03T12:19:34+00:00",
   "source": "COES Generación (medidores, últimos 6 meses)",
   "source_date": "2026-11",
   "data": [
@@ -50,12 +50,12 @@
     },
     {
       "month": "2026-11",
-      "hydro": 1581.5,
+      "hydro": 2260.4,
       "gas": 2486.0,
       "wind": 288.0,
-      "solar": 307.6,
-      "biomass": 38.3,
-      "other": 118.8
+      "solar": 315.1,
+      "biomass": 49.8,
+      "other": 119.4
     }
   ],
   "reliability": "verified",
