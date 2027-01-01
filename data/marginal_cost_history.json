@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T17:37:14+00:00",
+  "generated_at": "2027-01-01T17:58:46+00:00",
   "source": "COES ExportarMasivo (últimos 6 meses reales) + curado histórico",
-  "source_date": "2026-11",
+  "source_date": "2026-12",
   "data": [
     {
       "month": "2016-01",
@@ -484,10 +484,6 @@
       "cmg_usd_mwh": 26.9
     },
     {
-      "month": "2026-06",
-      "cmg_usd_mwh": 34.3
-    },
-    {
       "month": "2026-07",
       "cmg_usd_mwh": 87.6
     },
@@ -506,6 +502,10 @@
     {
       "month": "2026-11",
       "cmg_usd_mwh": 116.0
+    },
+    {
+      "month": "2026-12",
+      "cmg_usd_mwh": 59.8
     }
   ],
   "reliability": "verified",
